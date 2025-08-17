@@ -1,0 +1,8 @@
+[package]
+name = "binance"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+jiff = "0.1"
+thiserror = "1.0"
